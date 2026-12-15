@@ -38,7 +38,7 @@ exactly as convincing as right code. Everything below follows from that.
 **There is exactly one way to install this. It is a Claude Code plugin.**
 
 ```
-/plugin marketplace add steffenmaas/founder-os
+/plugin marketplace add ocean-one-ventures/founder-os
 /plugin install agentic-dev@founder-os
 ```
 
@@ -63,7 +63,7 @@ That is the whole installation. No `git clone`, no `git pull`, no submodule, no 
 Only then, and only as a fallback:
 
 ```bash
-git clone https://github.com/steffenmaas/founder-os /tmp/founder-os
+git clone https://github.com/ocean-one-ventures/founder-os /tmp/founder-os
 bash /tmp/founder-os/plugins/agentic-dev/tools/install.sh
 ```
 
@@ -292,7 +292,7 @@ This is the feedback loop that keeps the module honest.
         ▼   groups related learnings, drafts the rule change,
         │   picks the enforcement level, runs validate + hook tests
         ▼
-  PR against steffenmaas/founder-os
+  PR against ocean-one-ventures/founder-os
         ▼   reviewed by a human — a rule has a cost, and the PR must state it
         ▼
   merged → /plugin update → the rule reaches every project
@@ -392,4 +392,4 @@ know: **policy** (where things live, limits, thresholds, role boundaries), **enf
 context. When cutting further: cut knowledge, never policy — and never remove a rule whose
 incident you cannot name as resolved.
 
-*Ocean One Ventures · Founder OS v2.0 · Module 16 · agentic-dev v0.9.6*
+*Ocean One Ventures · Founder OS v2.0 · Module 16 · agentic-dev v0.9.7*

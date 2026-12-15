@@ -31,7 +31,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           installed=$(cat .founder-os/VERSION 2>/dev/null || echo "none")
-          tag=$(gh release view --repo steffenmaas/founder-os --json tagName -q .tagName 2>/dev/null || echo "")
+          tag=$(gh release view --repo ocean-one-ventures/founder-os --json tagName -q .tagName 2>/dev/null || echo "")
           latest="${tag##*/v}"
           echo "installed=$installed  latest=$latest"
           if [ -z "$latest" ] || [ "$installed" = "$latest" ]; then
@@ -45,7 +45,7 @@ jobs:
         if: steps.cmp.outputs.update == 'true'
         run: |
           git clone --depth 1 --branch "${{ steps.cmp.outputs.tag }}" \
-            https://github.com/steffenmaas/founder-os /tmp/founder-os
+            https://github.com/ocean-one-ventures/founder-os /tmp/founder-os
           bash /tmp/founder-os/plugins/agentic-dev/tools/install.sh --update
       - name: Open the update PR
         if: steps.cmp.outputs.update == 'true'
@@ -66,4 +66,4 @@ jobs:
           gh pr list --head "$BRANCH" --state open --json number -q '.[0].number' | grep -q . || \
             gh pr create --head "$BRANCH" \
               --title "chore: update .founder-os to v${{ steps.cmp.outputs.latest }}" \
-              --body "Automated daily check: founder-os released v${{ steps.cmp.outputs.latest }} (installed: previous). Managed rulebook refreshed via \`install.sh --update\`; project files untouched. Release notes: https://github.com/steffenmaas/founder-os/releases/tag/${{ steps.cmp.outputs.tag }}"
+              --body "Automated daily check: founder-os released v${{ steps.cmp.outputs.latest }} (installed: previous). Managed rulebook refreshed via \`install.sh --update\`; project files untouched. Release notes: https://github.com/ocean-one-ventures/founder-os/releases/tag/${{ steps.cmp.outputs.tag }}"

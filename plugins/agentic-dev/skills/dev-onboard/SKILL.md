@@ -126,7 +126,7 @@ but are configuration (see the adoption guide, step 6).
 
 The module improves through learnings travelling from projects back upstream. **That only
 happens if this project is allowed to send them — so ask, once, here.** Never assume
-consent: upstreaming is a **publication act**. `steffenmaas/founder-os` is a public
+consent: upstreaming is a **publication act**. `ocean-one-ventures/founder-os` is a public
 repository, so anything sent becomes readable by anyone.
 
 Ask with `AskUserQuestion`, and state that consequence in the question:

@@ -14,13 +14,13 @@ handoff, dev/QA separation, the deploy gate, Conventional Commits from adoption 
 
 ## Step 0 — Preconditions (5 minutes)
 
-1. The module must be installable: `steffenmaas/founder-os` `main` must contain the plugin
+1. The module must be installable: `ocean-one-ventures/founder-os` `main` must contain the plugin
    (merged marketplace layout). To test before a merge, add the marketplace from a local
    clone instead: `/plugin marketplace add /path/to/founder-os`.
 2. In Claude Code (terminal or desktop app):
 
 ```
-/plugin marketplace add steffenmaas/founder-os
+/plugin marketplace add ocean-one-ventures/founder-os
 /plugin install agentic-dev@founder-os
 ```
 
@@ -35,7 +35,7 @@ handoff, dev/QA separation, the deploy gate, Conventional Commits from adoption 
    review its own diff, silently.
 
    **No manual file handling needed:** tell the session to do it. One paste-able prompt in a
-   cloud session on the target repo: *"Clone `steffenmaas/founder-os` and follow
+   cloud session on the target repo: *"Clone `ocean-one-ventures/founder-os` and follow
    `plugins/agentic-dev/docs/adopt-existing-project.md` from step 1. Commit `.claude/`
    along with everything else."* The clone gives the *current* session the rulebook right
    away; the committed `.claude/` gives every *future* session the runtime.

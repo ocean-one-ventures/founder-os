@@ -26,7 +26,7 @@ This mirrors how `fund-os` is structured: one marketplace, one or more plugins i
 ```json
 {
   "name": "founder-os",
-  "owner": { "name": "Ocean One Ventures", "url": "https://github.com/steffenmaas" },
+  "owner": { "name": "Ocean One Ventures", "url": "https://github.com/ocean-one-ventures" },
   "metadata": {
     "description": "Founder OS — the AI agent stack for startup building. 28 agents, 7 modules, Pre-Seed to Series A.",
     "version": "2.0.0"
@@ -51,8 +51,8 @@ three weeks.
 
 | Where you work | How to install | Reach |
 |---|---|---|
-| **Terminal / CLI** | `/plugin marketplace add steffenmaas/founder-os` then `/plugin install agentic-dev@founder-os` | The machine you ran it on |
-| **Claude Code app** (desktop/mobile) | Customize → Plugins → add → add marketplace → the `steffenmaas/founder-os` GitHub repo → enable `agentic-dev` | The account, on the devices that sync it |
+| **Terminal / CLI** | `/plugin marketplace add ocean-one-ventures/founder-os` then `/plugin install agentic-dev@founder-os` | The machine you ran it on |
+| **Claude Code app** (desktop/mobile) | Customize → Plugins → add → add marketplace → the `ocean-one-ventures/founder-os` GitHub repo → enable `agentic-dev` | The account, on the devices that sync it |
 | **Cloud sessions** (`claude.ai/code`, scheduled runs) | **Neither of the above reaches them.** See below. | — |
 
 ### Updating: the marketplace cache is refreshed separately from the plugin
@@ -76,7 +76,7 @@ Toggling the plugin off and on does **not** refetch metadata; neither does resta
 app. Compare against the source of truth before assuming the client is right:
 
 ```bash
-curl -sS https://raw.githubusercontent.com/steffenmaas/founder-os/main/.claude-plugin/marketplace.json
+curl -sS https://raw.githubusercontent.com/ocean-one-ventures/founder-os/main/.claude-plugin/marketplace.json
 ```
 
 None of this affects cloud sessions or CI — those never load the plugin at all and take

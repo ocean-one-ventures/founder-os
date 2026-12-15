@@ -24,7 +24,7 @@ plugins inside it (`plugins/<name>/`).
 
 | Plugin | Module | Status |
 |---|---|---|
-| [`agentic-dev`](plugins/agentic-dev/) | 16 · Agentic Dev — Product & Tech Delivery, Pre-Seed | v0.9.6 |
+| [`agentic-dev`](plugins/agentic-dev/) | 16 · Agentic Dev — Product & Tech Delivery, Pre-Seed | v0.9.7 |
 
 ## How to use this — concretely
 
@@ -33,7 +33,7 @@ plugins inside it (`plugins/<name>/`).
 **Terminal or desktop app — install once** (per machine, takes effect in every project):
 
 ```
-/plugin marketplace add steffenmaas/founder-os
+/plugin marketplace add ocean-one-ventures/founder-os
 /plugin install agentic-dev@founder-os
 ```
 
@@ -57,7 +57,7 @@ every session of that repo has a working `builder`, anywhere.
 
 In a cloud session on the target project, paste:
 
-> Set this project up for Founder OS: clone `steffenmaas/founder-os` and follow
+> Set this project up for Founder OS: clone `ocean-one-ventures/founder-os` and follow
 > `plugins/agentic-dev/docs/adopt-existing-project.md` from step 1. Commit `.claude/`
 > together with the rest — it carries the subagents, skills and hooks into every future
 > session.
@@ -127,7 +127,7 @@ load — was a variant of *the session was the state*.
 There is no plugin system there, so use the file-based fallback — once per project:
 
 ```bash
-git clone https://github.com/steffenmaas/founder-os /tmp/founder-os
+git clone https://github.com/ocean-one-ventures/founder-os /tmp/founder-os
 cd ~/Repository/<your-project>
 bash /tmp/founder-os/plugins/agentic-dev/tools/install.sh
 ```

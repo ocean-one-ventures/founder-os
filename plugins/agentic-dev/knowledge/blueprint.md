@@ -373,7 +373,7 @@ non-obvious workaround, or a rule here did not fit.
 ### 9.3 Upstream
 
 `scope: upstream` learnings describe what would happen in any project. `/dev-learn
---upstream` bundles them into one PR against `steffenmaas/founder-os` with the proposed
+--upstream` bundles them into one PR against `ocean-one-ventures/founder-os` with the proposed
 rule change and its enforcement level; on merge, `/plugin update` carries it everywhere;
 the learning is marked `submitted:`. **A rule is created after an incident, never
 preventively.** And **a rule change ships with its check wherever one is mechanically

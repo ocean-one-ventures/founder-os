@@ -39,7 +39,7 @@ done
 # Plugin root: set by Claude Code, otherwise inferred from this script's location.
 ROOT="${CLAUDE_PLUGIN_ROOT:-$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)}"
 TARGET="${FOUNDER_OS_TARGET:-$PWD}"
-REPO_URL="${FOUNDER_OS_REPO:-https://github.com/steffenmaas/founder-os}"
+REPO_URL="${FOUNDER_OS_REPO:-https://github.com/ocean-one-ventures/founder-os}"
 
 say()  { printf '  %s\n' "$*"; }
 head_() { printf '\n\033[1m%s\033[0m\n' "$*"; }
