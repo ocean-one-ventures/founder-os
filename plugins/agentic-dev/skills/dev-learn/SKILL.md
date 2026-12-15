@@ -155,12 +155,12 @@ templates/project/.github/workflows/  (a CI gate)
 ### 4. Open the PR
 
 ```bash
-gh repo clone steffenmaas/founder-os /tmp/founder-os-upstream
+gh repo clone ocean-one-ventures/founder-os /tmp/founder-os-upstream
 # branch: learning/<area>-<slug>
 # copy the learning files to docs/learnings/incoming/
 # apply the proposed rule changes
 # run: python3 tools/validate.py && bash tools/test_hooks.sh
-gh pr create --repo steffenmaas/founder-os --title "learning(<area>): <rule>" --body-file <body>
+gh pr create --repo ocean-one-ventures/founder-os --title "learning(<area>): <rule>" --body-file <body>
 ```
 
 PR body structure:
